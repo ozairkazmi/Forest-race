@@ -1,0 +1,6 @@
+{
+  "name": "Forest Race",
+  "description": "Fully open-world multiplayer 3D forest exploration game featuring vast natural landscapes, hidden landmarks, dynamic atmospheres, real-time explorer interaction, chat, and responsive PC & mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
